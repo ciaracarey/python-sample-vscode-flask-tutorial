@@ -24,7 +24,7 @@ jobs:
 
     # 1. OIDC login – populates $CLOUDSMITH_API_KEY
     - name: Cloudsmith OIDC login
-      uses: cloudsmith-io/cloudsmith-cli-action@v1.0.2
+      uses: cloudsmith-io/cloudsmith-cli-action@v1.0.2 
       with:
         oidc-namespace:    ${{ env.CS_ORG }}
         oidc-service-slug: ${{ env.SERVICE }}
